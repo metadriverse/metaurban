@@ -6,7 +6,7 @@ import numpy as np
 import logging
 import tqdm
 from metaurban import SidewalkStaticMetaUrbanEnv
-from metadrive.utils import setup_logger
+from metaurban.utils import setup_logger
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
