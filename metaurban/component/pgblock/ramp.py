@@ -48,7 +48,7 @@ class InRampOnStraight(Ramp):
 
     def _try_plug_into_previous_block(self) -> bool:
         length = self.get_config()[Parameter.length]
-        extension_length = self.get_config()[Parameter.extension_length]
+        extension_length = self.get_config()[Parameter.length]
         no_cross = True
 
         # extend road and acc raod part, part 0
@@ -240,7 +240,7 @@ class OutRampOnStraight(Ramp):
         sin_angle = math.sin(np.deg2rad(self.ANGLE))
         cos_angle = math.cos(np.deg2rad(self.ANGLE))
         dec_lane_len = self.get_config()[Parameter.length]
-        extension_len = self.get_config()[Parameter.extension_length]
+        extension_len = self.get_config()[Parameter.length]
         longitude_len = sin_angle * self.RADIUS * 2 + cos_angle * self.CONNECT_PART_LEN + self.RAMP_LEN + self.EXTRA_LEN
 
         self.set_part_idx(0)
